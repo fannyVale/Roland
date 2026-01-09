@@ -1,0 +1,22 @@
+.im{
+    background-color: darkgray;
+    padding: 10px;
+    border: 5px;
+    border-radius: 5px;
+    text-align: center;
+}
+.about{
+    background-color: black;
+    color: white;
+}
+#ds{
+    height: 50px;
+    width: 80px;
+}
+#tg{
+    height: 50px;
+    width: 80px;
+}
+#meme{
+    padding: 10%;
+}
